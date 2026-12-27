@@ -1,4 +1,4 @@
-# Hi, I'm Aayushi Singh 👋
+# Hi, I'm Ayushi Singh 👋
 
 🎓 B.Tech Computer Science Engineering Student (AIML)
 
