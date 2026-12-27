@@ -19,3 +19,11 @@
 
 ### Connect With Me
 - LinkedIn: [My LinkedIn Profile](PASTE_YOUR_LINKEDIN_URL_HERE)
+🛠️ My Skills
+Python
+Artificial Intelligence
+Machine Learning
+Deep Learning
+Data Science
+📫 Connect With Me
+GitHub: @Ayushii00
