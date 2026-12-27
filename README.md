@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Aayushi Singh 👋
 
-<!--
-**Ayushii00/Ayushii00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering Student (AIML)
 
-Here are some ideas to get you started:
+💻 Interested in Artificial Intelligence, Machine Learning and Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning new technologies and improving my technical skills.
+
+### About Me
+- Computer Science Engineering student specializing in AI & ML.
+- Interested in Artificial Intelligence and Machine Learning.
+- Good communication and interpersonal skills.
+- Always eager to learn and explore new technologies.
+
+### My Projects
+1. Lung Cancer Prediction Using Machine Learning
+2. Wildlife Image Classification Using Deep Learning
+3. Anomaly Detection in Network Traffic Using a Hybrid Explainable Machine Learning Framework
+
+### Connect With Me
+- LinkedIn: [My LinkedIn Profile](PASTE_YOUR_LINKEDIN_URL_HERE)
